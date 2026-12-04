@@ -10,8 +10,8 @@ Titulaire d'une **Licence en Développement et Administration d'Applications** a
 
 - 🎯 J'approfondis actuellement : **Python, Data Science, Microservices & Architecture Logicielle**.
 - 💡 Intérêts : Développement Web/Mobile, Analyse de données, UI/UX & Production Multimédia.
-- 📧 Me contacter : **assaneabdouroihamane2@gmail.com**
-- 💼 LinkedIn : [Abdouroihamane Assane](https://www.linkedin.com/in/abdouroihamane-assane-5b57a8379)
+- 📧 Email : **assaneabdouroihamane2@gmail.com**
+- 💼 LinkedIn : **[Abdouroihamane Assane](https://www.linkedin.com/in/abdouroihamane-assane-5b57a8379)**
 
 ---
 
@@ -27,9 +27,9 @@ Titulaire d'une **Licence en Développement et Administration d'Applications** a
 
 ### 📌 Projets Phares
 
-- **🛒 Plateforme E-Commerce Étudiante (Projet de Fin d'Études)**
+- **Plateforme E-Commerce Étudiante (Projet de Fin d'Études)**
   Application web complète d'achat et de vente en ligne destinée aux étudiants (Architecture technique, modélisation de base de données et développement full-stack).
-- **🤝 Application de Gestion de Tontines**
+- **Application de Gestion de Tontines**
   Solution web conçue avec **Laravel** et **MySQL** permettant de digitaliser et sécuriser le suivi des cotisations collectives.
-- **🔐 Infrastructure Réseau & Portail Captif**
+- **Infrastructure Réseau & Portail Captif**
   Déploiement d'un portail captif sous Linux (ZeroShell) et administration de services réseaux (DNS, DHCP, Active Directory sous Windows Server).
